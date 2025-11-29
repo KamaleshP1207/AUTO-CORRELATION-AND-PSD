@@ -69,6 +69,8 @@ plot(fw2);
 ## **Output:**
 <img width="1845" height="992" alt="image" src="https://github.com/user-attachments/assets/fa6c97f0-077f-4ec4-b816-1ab9788e780b" />
 
+![WhatsApp Image 2025-11-29 at 14 13 09_42556ed3](https://github.com/user-attachments/assets/49e25250-075c-4f7c-804e-34c310da5212)
+
 
 
 ---
